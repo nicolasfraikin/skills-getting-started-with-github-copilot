@@ -39,6 +39,7 @@ activities = {
         "max_participants": 18,
         "participants": ["james@mergington.edu"]
         },
+        
     "Art Studio": {
         "description": "Explore painting, drawing, and sculpture techniques",
         "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
